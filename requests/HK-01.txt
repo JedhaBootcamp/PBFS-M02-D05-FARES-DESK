@@ -1,0 +1,4 @@
+Request HK-01, from the Hong Kong website team
+The fares page moves to the Hong Kong site.
+Show every fare in Hong Kong dollars, at 7.8 HK$ per US dollar, rounded to the dollar.
+Update the note, the title of the Fare column and AGENTS.md.
