@@ -1,46 +1,46 @@
 {
-  "currency": "USD",
+  "currency": "HKD",
   "fares": [
     {
       "from": "Da Nang",
       "to": "New York",
       "cabin": "Business",
-      "fare": 16000,
+      "fare": 124800,
       "journey_time": "23 h"
     },
     {
       "from": "Hanoi",
       "to": "New York",
       "cabin": "Business",
-      "fare": 15800,
+      "fare": 123240,
       "journey_time": "22 h"
     },
     {
       "from": "Ho Chi Minh City",
       "to": "London",
       "cabin": "Business",
-      "fare": 9400,
+      "fare": 73320,
       "journey_time": "17 h"
     },
     {
       "from": "Hanoi",
       "to": "Paris",
       "cabin": "Business",
-      "fare": 9100,
+      "fare": 70980,
       "journey_time": "16 h"
     },
     {
       "from": "Da Nang",
       "to": "Sydney",
       "cabin": "Premium Economy",
-      "fare": 3200,
+      "fare": 24960,
       "journey_time": "13 h"
     },
     {
       "from": "Ho Chi Minh City",
       "to": "Los Angeles",
       "cabin": "Economy",
-      "fare": 1450,
+      "fare": 11310,
       "journey_time": "19 h"
     }
   ]
